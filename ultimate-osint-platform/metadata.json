@@ -1,0 +1,5 @@
+{
+  "name": "Hack Master - Ultimate OSINT Platform",
+  "description": "A visually striking, hacker-themed OSINT (Open Source Intelligence) dashboard that uses AI to simulate data retrieval for various probe types like mobile numbers, emails, and vehicles.",
+  "requestFramePermissions": []
+}
